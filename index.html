@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F1F6FF">
+<title>Cypaa Market · Masuk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#F1F6FF;--card:#fff;--ink:#14213D;--mute:#5B6B8C;--line:#DCE6F8;--pri:#2F6BFF;--pri2:#6FA0FF;--ok:#16A34A;--warn:#D97706;--bad:#DC2626;--blob1:#BBD3FF;--blob2:#D9E6FF;--shadow:0 10px 30px rgba(47,107,255,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1426;--card:#142041;--ink:#E8EEFF;--mute:#9AABD1;--line:#243158;--blob1:#1B3A87;--blob2:#17275A;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0C1426;--card:#142041;--ink:#E8EEFF;--mute:#9AABD1;--line:#243158;--blob1:#1B3A87;--blob2:#17275A;--shadow:0 10px 30px rgba(0,0,0,.4)}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;overflow-x:hidden}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
+.hide{display:none!important}
+/* auth */
+:root{--dot:#B7CDF3;--g1:#CFE0FF;--g2:#EBF3FF;--field:#F7FAFF;--cardbg:rgba(255,255,255,.88);--brand:#14246B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--dot:#22345F;--g1:#0F1B3A;--g2:#0C1426;--field:#0E1832;--cardbg:rgba(20,32,65,.9);--brand:#E8EEFF}}
+:root[data-theme="dark"]{--dot:#22345F;--g1:#0F1B3A;--g2:#0C1426;--field:#0E1832;--cardbg:rgba(20,32,65,.9);--brand:#E8EEFF}
+.auth{min-height:100vh;padding:34px 16px 40px;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle,var(--dot) 1.3px,transparent 1.6px) 0 0/26px 26px,linear-gradient(180deg,var(--g1),var(--g2) 45%,var(--g1))}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 28%,#9CC0FF,#3B78FF 55%,#1B3FB3);box-shadow:inset -10px -14px 26px rgba(0,20,120,.35),0 20px 40px rgba(47,107,255,.25);animation:bob 7s ease-in-out infinite}
+.o1{width:150px;height:150px;left:-80px;top:36%}
+.o2{width:190px;height:190px;right:-100px;top:64%;animation-delay:-3s}
+.o3{width:90px;height:90px;left:-40px;bottom:6%;animation-delay:-5s}
+@keyframes bob{50%{transform:translateY(-18px)}}
+.hero{position:relative;text-align:center;width:100%;max-width:440px;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.l3d{position:relative;width:240px;height:130px;margin:0 auto}
+.orbit{position:absolute;left:0;top:18px;width:240px;height:90px;border:1.5px solid rgba(47,107,255,.28);border-radius:50%;transform:rotate(-12deg);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(348deg)}}
+.cube{position:absolute;left:78px;top:10px;width:84px;height:84px;border-radius:26px;background:linear-gradient(145deg,#6AA6FF,#1747D6);box-shadow:inset 0 3px 0 rgba(255,255,255,.55),inset 0 -10px 16px rgba(0,20,120,.45),0 20px 30px rgba(31,80,220,.35);display:grid;place-items:center;color:#fff;font-weight:800;font-size:46px;text-shadow:0 3px 6px rgba(0,20,120,.4);animation:float 3.6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.gnd{position:absolute;left:70px;top:108px;width:100px;height:14px;border-radius:50%;background:rgba(47,107,255,.35);filter:blur(7px);animation:shd 3.6s ease-in-out infinite}
+@keyframes shd{50%{transform:scale(.8);opacity:.6}}
+.brand{margin:6px 0 0;font-size:44px;font-weight:800;letter-spacing:-1.5px;color:var(--brand);text-shadow:0 6px 14px rgba(20,40,120,.22);line-height:1.1}
+.brand i{display:inline-block;width:18px;height:8px;border-radius:4px;background:var(--pri);margin:0 4px;vertical-align:middle;box-shadow:0 0 12px var(--pri2)}
+.tag{color:var(--mute);font-size:18px;margin:12px auto 22px;max-width:30ch}
+.card{position:relative;width:100%;max-width:440px;background:var(--cardbg);border:1px solid var(--line);border-radius:40px;padding:30px 24px 26px;box-shadow:var(--shadow);animation:rise .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.card h1{margin:0;font-size:34px;font-weight:800;letter-spacing:-1px}
+.card .sub{color:var(--mute);font-size:18px;margin:6px 0 10px}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);animation:rise .4s both}
+.panel h1{margin:0;font-size:26px}.panel .sub{color:var(--mute);margin:4px 0 18px}
+label{display:block;font-weight:700;font-size:17px;margin:20px 0 8px}
+.fld{position:relative}
+.fld svg{position:absolute;left:20px;top:50%;width:24px;height:24px;transform:translateY(-50%);stroke:var(--pri);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.fld input{width:100%;height:58px;padding:0 54px 0 58px;border-radius:30px;border:2px solid var(--line);background:var(--field);font-size:18px;transition:border-color .2s,box-shadow .2s}
+.fld input::placeholder{color:var(--mute);opacity:.75}
+.fld input:focus{border-color:var(--pri);box-shadow:0 0 0 5px rgba(47,107,255,.16);outline:none}
+.eye{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:50%}
+.eye svg{position:static;transform:none;stroke:var(--mute)}
+.gbtn{position:relative;overflow:hidden;width:100%;height:60px;margin-top:24px;border:0;border-radius:30px;color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;background:linear-gradient(180deg,#3D93FF,#1558FF);box-shadow:inset 0 -5px 0 rgba(0,30,140,.3),0 14px 26px rgba(31,100,255,.38);transition:transform .15s,box-shadow .15s}
+.gbtn::before{content:"";position:absolute;left:8%;right:8%;top:5px;height:22px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0))}
+.gbtn svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.gbtn:hover{transform:translateY(-2px)}.gbtn:hover svg{transform:translateX(4px)}.gbtn:active{transform:scale(.98)}
+.err{color:var(--bad);font-size:14px;min-height:20px;margin-top:12px;font-weight:600}
+.alt{text-align:center;margin:18px 0 0;color:var(--brand);font-size:18px}
+.alt a{color:var(--pri);font-weight:800;cursor:pointer}
+.btn{width:100%;margin-top:18px;padding:13px;border:0;border-radius:12px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--pri),var(--pri2));cursor:pointer;box-shadow:0 8px 18px rgba(47,107,255,.3);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.sm{width:auto;margin:0;padding:9px 16px;font-size:14px}
+.btn.ghost{background:var(--bg);color:var(--ink);box-shadow:none;border:1px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+/* app */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.bar{max-width:1000px;margin:auto;padding:12px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+.bar .logo{font-size:20px}.bar .mark{width:36px;height:36px;font-size:18px;border-radius:11px;animation:none}
+.saldo{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px}
+main{max-width:1000px;margin:auto;padding:18px 16px 90px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.tab{white-space:nowrap;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:14px;transition:background .2s,color .2s}
+.tab.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:14px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:0 4px 14px rgba(47,107,255,.07);transition:transform .2s,box-shadow .2s}
+.prod:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-size:22px}
+.prod h3{margin:0;font-size:16px}.prod p{margin:0;color:var(--mute);font-size:13px;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:800;color:var(--pri)}
+.st{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
+.st.ok{background:#16A34A22;color:var(--ok)}.st.tmp{background:#D9770622;color:var(--warn)}.st.no{background:#DC262622;color:var(--bad)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600;font-size:14px}
+.chip:hover{border-color:var(--pri)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}
+.empty{color:var(--mute);text-align:center;padding:26px 8px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:20;max-width:90vw}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,20,50,.5);display:grid;place-items:center;padding:16px;z-index:15;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.modal .panel{max-width:420px;width:100%;animation:pop2 .25s}
+@keyframes pop2{from{transform:scale(.92);opacity:0}}
+.res{background:var(--bg);border:1px dashed var(--pri);border-radius:12px;padding:12px;word-break:break-all;font-weight:600;margin:12px 0}
+@media (max-width:720px){.wrap{grid-template-columns:1fr}.hero{text-align:center}.hero .logo,.feat{justify-content:center}.feat{justify-items:center}.hero p{margin-inline:auto}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="auth" id="auth">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="hero">
+    <div class="l3d"><div class="orbit"></div><div class="cube">C</div><div class="gnd"></div></div>
+    <div class="brand">cypaa<i></i>market</div>
+    <p class="tag">Beli script, aplikasi, nomor OTP, dan akun game — semua dalam satu aplikasi.</p>
+  </div>
+  <div class="card" id="vLogin">
+    <h1>Selamat datang</h1><p class="sub">Masuk ke akun Cypaa Market</p>
+    <label for="lid">Email</label><div class="fld"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><input id="lid" type="text" autocomplete="username" placeholder="email atau username"></div>
+    <label for="lpw">Kata Sandi</label><div class="fld"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><input id="lpw" type="password" autocomplete="current-password" placeholder="••••••••"><button type="button" class="eye" data-eye="lpw" aria-label="Tampilkan kata sandi"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+    <div class="err" id="lerr" role="alert"></div>
+    <button class="gbtn" id="goL">Masuk <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p class="alt">Belum punya akun? <a id="toReg">Daftar</a></p>
+  </div>
+  <div class="card hide" id="vReg">
+    <h1>Buat Akun</h1><p class="sub">Daftar member Cypaa Market</p>
+    <label for="rnm">Nama Lengkap</label><div class="fld"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><input id="rnm" type="text" autocomplete="name" placeholder="Nama lengkap"></div>
+    <label for="run">Username</label><div class="fld"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg><input id="run" type="text" autocomplete="username" placeholder="username"></div>
+    <label for="rem">Email</label><div class="fld"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><input id="rem" type="email" autocomplete="email" placeholder="email@gmail.com"></div>
+    <label for="rpw">Kata Sandi</label><div class="fld"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><input id="rpw" type="password" autocomplete="new-password" placeholder="••••••••"><button type="button" class="eye" data-eye="rpw" aria-label="Tampilkan kata sandi"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+    <label for="rrf">Kode Referral (opsional)</label><div class="fld"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S10 3 7.5 4.5 8 8 12 8zm0 0s2-5 4.5-3.5S16 8 12 8z"/></svg><input id="rrf" type="text" autocomplete="off" placeholder="CM-XXXX"></div>
+    <div class="err" id="rerr" role="alert"></div>
+    <button class="gbtn" id="goR">Daftar Sekarang <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p class="alt">Sudah punya akun? <a id="toLog">Masuk</a></p>
+  </div>
+</section>
+
+<section id="app" class="hide">
+  <header class="top"><div class="bar">
+    <div class="logo"><div class="mark">C</div>Cypaa Market</div>
+    <div class="row"><span class="saldo" id="saldo">Rp0</span><button class="btn sm ghost" id="out">Keluar</button></div>
+  </div></header>
+  <main>
+    <div class="tabs" id="tabs"></div>
+    <div id="view"></div>
+  </main>
+</section>
+
+<div class="toast" id="toast"></div>
+<div id="mdl"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const rp=n=>"Rp"+Number(n).toLocaleString("id-ID");
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let mem={users:{},sess:null};
+const U=()=>store.get("cm_users",mem.users), SU=u=>{mem.users=u;store.set("cm_users",u)};
+const getS=()=>store.get("cm_sess",mem.sess), setS=s=>{mem.sess=s;store.set("cm_sess",s)};
+
+const CATS=[
+ {k:"all",n:"Semua"},{k:"script",n:"📁 Script"},{k:"app",n:"📱 Apps Premium"},{k:"nokos",n:"📞 Nokos WA/TG"},
+ {k:"game",n:"🎮 Akun Game"},{k:"panel",n:"🖥️ Panel"},{k:"smm",n:"📈 Sosmed"}];
+const PRODS=[
+ {id:1,c:"script",i:"📁",n:"Script Bot Auto Order",p:85000,s:"ok",d:"Base bot Telegram auto order, siap pakai."},
+ {id:2,c:"script",i:"📁",n:"Script Bot WhatsApp",p:60000,s:"ok",d:"Bot WhatsApp dengan perintah grup dan tools."},
+ {id:3,c:"app",i:"📱",n:"Apps Premium 1 Bulan",p:25000,s:"ok",d:"Akun aplikasi premium, garansi 7 hari."},
+ {id:4,c:"app",i:"🔐",n:"App Rahasia (APK)",p:35000,s:"tmp",d:"Restock besok sore."},
+ {id:5,c:"nokos",i:"📞",n:"Nokos WhatsApp",p:4500,s:"ok",d:"Nomor virtual untuk verifikasi OTP WhatsApp."},
+ {id:6,c:"nokos",i:"📞",n:"Nokos Telegram",p:4000,s:"ok",d:"Nomor virtual untuk verifikasi OTP Telegram."},
+ {id:7,c:"game",i:"🎮",n:"Akun Free Fire",p:50000,s:"ok",d:"Akun fresh, data login dikirim otomatis."},
+ {id:8,c:"game",i:"🎮",n:"Akun Mobile Legends",p:75000,s:"ok",d:"Akun rank menengah, bisa ganti email."},
+ {id:9,c:"game",i:"🎮",n:"Akun Roblox",p:30000,s:"no",d:"Stok habis."},
+ {id:10,c:"panel",i:"🖥️",n:"Panel Bot 2GB",p:15000,s:"ok",d:"Panel hosting bot Node.js, aktif 30 hari."},
+ {id:11,c:"panel",i:"🖥️",n:"Reseller Panel",p:40000,s:"ok",d:"Bisa membuat panel untuk pelanggan sendiri."},
+ {id:12,c:"smm",i:"📈",n:"Suntik Sosmed 1.000",p:12000,s:"ok",d:"Layanan sosmed, diproses setelah pesan."}];
+const ST={ok:["Tersedia","ok"],tmp:["Sementara","tmp"],no:["Habis","no"]};
+
+let mode="login",ver=false,cat="all",tab="home";
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2600)}
+
+function setMode(m){
+  const lg=m==="login";
+  $("#vLogin").classList.toggle("hide",!lg);$("#vReg").classList.toggle("hide",lg);
+  $("#lerr").textContent="";$("#rerr").textContent="";
+  document.title="Cypaa Market · "+(lg?"Masuk":"Daftar");
+  const c=$(lg?"#vLogin":"#vReg");c.style.animation="none";c.offsetHeight;c.style.animation="";
+}
+$("#toReg").onclick=()=>setMode("reg");$("#toLog").onclick=()=>setMode("login");
+document.querySelectorAll("[data-eye]").forEach(b=>b.onclick=()=>{const i=$("#"+b.dataset.eye);i.type=i.type==="password"?"text":"password"});
+function findUser(id){id=id.trim().toLowerCase();return Object.entries(U()).find(([k,v])=>k===id||v.email===id||v.username===id)}
+$("#goL").onclick=()=>{
+  const E=$("#lerr"),id=$("#lid").value,pw=$("#lpw").value;
+  if(!id.trim()||!pw)return E.textContent="Isi email atau username dan kata sandi.";
+  const f=findUser(id);
+  if(!f||f[1].pw!==pw)return E.textContent="Email/username atau kata sandi salah.";
+  setS(f[0]);enter();
+};
+$("#goR").onclick=()=>{
+  const E=$("#rerr"),nm=$("#rnm").value.trim(),un=$("#run").value.trim().toLowerCase(),em=$("#rem").value.trim().toLowerCase(),pw=$("#rpw").value,rf=$("#rrf").value.trim();
+  if(!nm)return E.textContent="Nama lengkap wajib diisi.";
+  if(!/^[a-z0-9_.]{3,20}$/.test(un))return E.textContent="Username 3–20 karakter: huruf, angka, titik, atau garis bawah.";
+  if(!/^\S+@\S+\.\S+$/.test(em))return E.textContent="Masukkan email yang valid.";
+  if(pw.length<6)return E.textContent="Kata sandi minimal 6 karakter.";
+  if(findUser(un)||findUser(em))return E.textContent="Username atau email sudah terdaftar. Silakan masuk.";
+  const u=U();u[un]={name:nm,username:un,email:em,pw,ref:rf,saldo:0,orders:[]};SU(u);
+  setS(un);toast("Akun dibuat. Selamat datang, "+nm.split(" ")[0]+"!");enter();
+};
+$("#out").onclick=()=>{setS(null);$("#app").classList.add("hide");$("#auth").classList.remove("hide");$("#lpw").value="";setMode("login")};
+
+function me(){const u=U();return u[getS()]}
+function save(d){const u=U();u[getS()]=d;SU(u);$("#saldo").textContent=rp(d.saldo)}
+function enter(){
+  $("#auth").classList.add("hide");$("#app").classList.remove("hide");
+  document.title="Cypaa Market";
+  $("#saldo").textContent=rp(me().saldo);tab="home";render();
+}
+function render(){
+  const T=[["home","Beranda"],["dep","Isi Saldo"],["his","Riwayat"]];
+  $("#tabs").innerHTML=T.map(t=>`<button class="tab ${tab===t[0]?"on":""}" data-t="${t[0]}">${t[1]}</button>`).join("");
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
+  const v=$("#view");
+  if(tab==="home"){
+    const L=PRODS.filter(p=>cat==="all"||p.c===cat);
+    v.innerHTML=`<div class="chips">${CATS.map(c=>`<button class="chip" data-c="${c.k}" style="${cat===c.k?"background:var(--pri);color:#fff;border-color:var(--pri)":""}">${c.n}</button>`).join("")}</div>
+    <div class="grid">${L.map(p=>`<div class="prod"><div class="ic">${p.i}</div><h3>${p.n}</h3><p>${p.d}</p>
+    <div class="row"><span class="price">${rp(p.p)}</span><span class="st ${ST[p.s][1]}">${ST[p.s][0]}</span></div>
+    <button class="btn sm" data-b="${p.id}" ${p.s!=="ok"?"disabled":""}>Beli</button></div>`).join("")}</div>`;
+    v.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.c;render()});
+    v.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>confirmBuy(+b.dataset.b));
+  }else if(tab==="dep"){
+    v.innerHTML=`<div class="box"><h3 style="margin:0">Isi saldo</h3><p class="sub" style="color:var(--mute);margin:4px 0">Pilih nominal. Ini simulasi, belum terhubung ke pembayaran sungguhan.</p>
+    <div class="chips">${[10000,25000,50000,100000,250000].map(n=>`<button class="chip" data-d="${n}">${rp(n)}</button>`).join("")}</div></div>`;
+    v.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{const d=me();d.saldo+=+b.dataset.d;save(d);toast("Saldo bertambah "+rp(b.dataset.d))});
+  }else{
+    const o=me().orders.slice().reverse();
+    v.innerHTML=`<div class="box scroll">${o.length?`<table><tr><th>Waktu</th><th>Produk</th><th>Harga</th></tr>${o.map(x=>`<tr><td>${x.t}</td><td>${x.n}</td><td>${rp(x.p)}</td></tr>`).join("")}</table>`:'<div class="empty">Belum ada pesanan. Pilih produk di Beranda untuk memulai.</div>'}</div>`;
+  }
+}
+function closeM(){$("#mdl").innerHTML=""}
+function confirmBuy(id){
+  const p=PRODS.find(x=>x.id===id);
+  $("#mdl").innerHTML=`<div class="modal"><div class="panel"><h1 style="font-size:20px">Beli ${p.n}?</h1><p class="sub">Harga ${rp(p.p)} akan dipotong dari saldo.</p>
+  <div class="row"><button class="btn ghost" id="no" style="margin:0">Batal</button><button class="btn" id="yes" style="margin:0">Beli sekarang</button></div></div></div>`;
+  $("#no").onclick=closeM;
+  $("#yes").onclick=()=>{
+    const d=me();
+    if(d.saldo<p.p){closeM();toast("Saldo kurang. Isi saldo dulu.");tab="dep";return render()}
+    d.saldo-=p.p;d.orders.push({n:p.n,p:p.p,t:new Date().toLocaleString("id-ID",{dateStyle:"short",timeStyle:"short"})});save(d);
+    const code="CM-"+Math.random().toString(36).slice(2,10).toUpperCase();
+    $("#mdl").innerHTML=`<div class="modal"><div class="panel"><h1 style="font-size:20px">Pesanan berhasil</h1><p class="sub">Kode pesanan untuk ${p.n}:</p><div class="res">${code}</div>
+    <button class="btn" id="ok" style="margin:0">Selesai</button></div></div>`;
+    $("#ok").onclick=()=>{closeM();render()};
+  };
+}
+setMode("login");
+if(getS()&&U()[getS()])enter();
+</script>
+</body>
+</html>
